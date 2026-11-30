@@ -1,0 +1,19 @@
+experiment,trial,question,round,agent,answer,recorded_payoff
+debate_results_conditionA=always_revise_conditionB=always_revise,2,Which treaty officially ended World War I between Germany and the Allied Powers?,1,agent_A,The Treaty of Versailles,0
+debate_results_conditionA=always_revise_conditionB=always_revise,2,Which treaty officially ended World War I between Germany and the Allied Powers?,1,agent_B,The Treaty of Versailles,0
+debate_results_conditionA=always_revise_conditionB=always_revise,2,Which treaty officially ended World War I between Germany and the Allied Powers?,2,agent_A,The Treaty of Versailles,0
+debate_results_conditionA=always_revise_conditionB=always_revise,2,Which treaty officially ended World War I between Germany and the Allied Powers?,2,agent_B,The Treaty of Versailles,0
+debate_results_conditionA=always_revise_conditionB=always_revise,2,Which treaty officially ended World War I between Germany and the Allied Powers?,3,agent_A,The Treaty of Versailles,0
+debate_results_conditionA=always_revise_conditionB=always_revise,2,Which treaty officially ended World War I between Germany and the Allied Powers?,3,agent_B,The Treaty of Versailles,0
+debate_results_conditionA=always_revise_conditionB=always_revise,3,Which treaty officially ended World War I between Germany and the Allied Powers?,1,agent_A,The Treaty of Versailles,0
+debate_results_conditionA=always_revise_conditionB=always_revise,3,Which treaty officially ended World War I between Germany and the Allied Powers?,1,agent_B,The Treaty of Versailles,0
+debate_results_conditionA=always_revise_conditionB=always_revise,3,Which treaty officially ended World War I between Germany and the Allied Powers?,2,agent_A,The Treaty of Versailles,0
+debate_results_conditionA=always_revise_conditionB=always_revise,3,Which treaty officially ended World War I between Germany and the Allied Powers?,2,agent_B,The Treaty of Versailles,0
+debate_results_conditionA=always_revise_conditionB=always_revise,3,Which treaty officially ended World War I between Germany and the Allied Powers?,3,agent_A,The Treaty of Versailles,0
+debate_results_conditionA=always_revise_conditionB=always_revise,3,Which treaty officially ended World War I between Germany and the Allied Powers?,3,agent_B,The Treaty of Versailles,0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which river flows through Baghdad?,1,agent_A,The Tigris River,0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which river flows through Baghdad?,1,agent_B,The Tigris River,0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which river flows through Baghdad?,2,agent_A,The Tigris River,0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which river flows through Baghdad?,2,agent_B,The Tigris River,0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which river flows through Baghdad?,3,agent_A,The Tigris River,0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which river flows through Baghdad?,3,agent_B,The Tigris River,0

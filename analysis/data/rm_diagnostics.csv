@@ -1,0 +1,4 @@
+experiment,strategy,mean_probability,min_probability,max_probability,min_cumulative_regret,max_cumulative_regret
+debate_results_conditionA=regret_matching_conditionB=regret_matching,evidence,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,0.0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,attack,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,0.0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,revise,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.0,0.0

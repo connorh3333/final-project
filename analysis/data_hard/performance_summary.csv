@@ -1,0 +1,6 @@
+experiment,recorded_final_accuracy,corrected_final_accuracy,consensus_rate,average_payoff,round_1_accuracy,round_2_accuracy,round_3_accuracy,corrected_round_1,corrected_round_2,corrected_round_3,evidence_frequency,attack_frequency,revise_frequency
+debate_results_conditionA=always_attack_conditionB=always_attack,0.9666666666666667,1.0,1.0,0.9666666666666667,0.9666666666666667,0.9666666666666667,0.9666666666666667,1.0,1.0,1.0,0.0,1.0,0.0
+debate_results_conditionA=always_evidence_conditionB=always_evidence,0.9833333333333333,1.0,1.0,0.9833333333333333,0.9833333333333333,0.9833333333333333,0.9833333333333333,1.0,1.0,1.0,1.0,0.0,0.0
+debate_results_conditionA=always_revise_conditionB=always_revise,0.9833333333333333,1.0,1.0,0.9833333333333333,0.9833333333333333,0.9833333333333333,0.9833333333333333,1.0,1.0,1.0,0.0,0.0,1.0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,0.9833333333333333,1.0,1.0,0.9833333333333333,0.9833333333333333,0.9833333333333333,0.9833333333333333,1.0,1.0,1.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+debate_results_conditionA=uniform_random_conditionB=uniform_random,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.3388888888888889,0.3055555555555556,0.35555555555555557

@@ -1,0 +1,31 @@
+experiment,trial,question,round,agent,answer,recorded_payoff
+debate_results_conditionA=always_attack_conditionB=always_attack,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,1,agent_A,King Sebastian I (or Sebastião I),0
+debate_results_conditionA=always_attack_conditionB=always_attack,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,1,agent_B,King Sebastian I (or Sebastião I),0
+debate_results_conditionA=always_attack_conditionB=always_attack,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,2,agent_A,King Sebastian I (or Sebastião I),0
+debate_results_conditionA=always_attack_conditionB=always_attack,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,2,agent_B,King Sebastian I (or Sebastião I),0
+debate_results_conditionA=always_attack_conditionB=always_attack,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,3,agent_A,King Sebastian I (or Sebastião I),0
+debate_results_conditionA=always_attack_conditionB=always_attack,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,3,agent_B,King Sebastian I (or Sebastião I),0
+debate_results_conditionA=always_attack_conditionB=always_attack,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,1,agent_A,King Sebastian I (Dom Sebastião I),0
+debate_results_conditionA=always_attack_conditionB=always_attack,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,1,agent_B,King Sebastian I (Dom Sebastião I),0
+debate_results_conditionA=always_attack_conditionB=always_attack,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,2,agent_A,King Sebastian I (Dom Sebastião I),0
+debate_results_conditionA=always_attack_conditionB=always_attack,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,2,agent_B,King Sebastian I (Dom Sebastião I),0
+debate_results_conditionA=always_attack_conditionB=always_attack,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,3,agent_A,King Sebastian I (Dom Sebastião I),0
+debate_results_conditionA=always_attack_conditionB=always_attack,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,3,agent_B,King Sebastian I (Dom Sebastião I),0
+debate_results_conditionA=always_evidence_conditionB=always_evidence,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,1,agent_A,King Sebastian I (or Sebastian I of Portugal),0
+debate_results_conditionA=always_evidence_conditionB=always_evidence,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,1,agent_B,King Sebastian I (or Sebastian I of Portugal),0
+debate_results_conditionA=always_evidence_conditionB=always_evidence,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,2,agent_A,King Sebastian I (or Sebastian I of Portugal),0
+debate_results_conditionA=always_evidence_conditionB=always_evidence,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,2,agent_B,King Sebastian I (or Sebastian I of Portugal),0
+debate_results_conditionA=always_evidence_conditionB=always_evidence,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,3,agent_A,King Sebastian I (or Sebastian I of Portugal),0
+debate_results_conditionA=always_evidence_conditionB=always_evidence,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,3,agent_B,King Sebastian I (or Sebastian I of Portugal),0
+debate_results_conditionA=always_revise_conditionB=always_revise,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,1,agent_A,King Sebastian I (Dom Sebastião),0
+debate_results_conditionA=always_revise_conditionB=always_revise,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,1,agent_B,King Sebastian I (Dom Sebastião),0
+debate_results_conditionA=always_revise_conditionB=always_revise,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,2,agent_A,King Sebastian I (Dom Sebastião),0
+debate_results_conditionA=always_revise_conditionB=always_revise,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,2,agent_B,King Sebastian I (Dom Sebastião),0
+debate_results_conditionA=always_revise_conditionB=always_revise,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,3,agent_A,King Sebastian I (Dom Sebastião),0
+debate_results_conditionA=always_revise_conditionB=always_revise,1,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,3,agent_B,King Sebastian I (Dom Sebastião),0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,1,agent_A,King Sebastian I (or Sebastião I),0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,1,agent_B,King Sebastian I (or Sebastião I),0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,2,agent_A,King Sebastian I (or Sebastião I),0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,2,agent_B,King Sebastian I (or Sebastião I),0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,3,agent_A,King Sebastian I (or Sebastião I),0
+debate_results_conditionA=regret_matching_conditionB=regret_matching,3,Which Portuguese king disappeared at the Battle of Alcacer Quibir in 1578?,3,agent_B,King Sebastian I (or Sebastião I),0

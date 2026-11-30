@@ -1,0 +1,6 @@
+# CSCE 631: LLM Debate with Regret Matching
+# Python >= 3.10
+# Compatible version ranges, not an exact freeze of the original environment.
+# The analysis script uses matplotlib; live debate scripts also use openai.
+matplotlib>=3.8,<4.0
+openai>=1.0,<3.0
